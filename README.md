@@ -1,6 +1,9 @@
 # PancakeBot generated with Grok 4.5
 
+> **Sample app from my blog post comparing Composer 2.5 and Grok 4.5 — [read the write-up](https://dub.sh/wox8HiN).**
+
 An AI agent that helps you design and build a custom pancake — pick a base, add toppings, and get suggestions along the way.
+
 
 ## Features
 
