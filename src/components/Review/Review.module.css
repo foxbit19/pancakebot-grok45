@@ -1,0 +1,88 @@
+.review {
+  flex: 1;
+  padding: 1.5rem 1.25rem 3rem;
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.header h1 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.header p {
+  margin-top: 0.35rem;
+}
+
+.previewWrap {
+  max-width: 320px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: white;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  background: var(--plate);
+}
+
+.btnPrimary {
+  background: var(--blueberry);
+  border-color: var(--blueberry);
+  color: white;
+}
+
+.btnPrimary:hover {
+  background: var(--blueberry-deep);
+}
+
+.btnAccent {
+  background: var(--butter);
+  border-color: var(--butter-deep);
+}
+
+.toast {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(107, 174, 143, 0.18);
+  border: 1px solid var(--mint);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.empty {
+  padding: 2rem;
+  text-align: center;
+  background: white;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.empty a {
+  font-weight: 700;
+}

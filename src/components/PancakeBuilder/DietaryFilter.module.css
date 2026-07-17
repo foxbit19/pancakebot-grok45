@@ -1,0 +1,43 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-right: 0.25rem;
+}
+
+.chip {
+  border: 1.5px solid var(--border);
+  background: white;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.chip:hover {
+  border-color: var(--blueberry);
+  color: var(--ink);
+}
+
+.chipActive {
+  background: var(--blueberry);
+  border-color: var(--blueberry);
+  color: white;
+}
+
+.chipActive:hover {
+  background: var(--blueberry-deep);
+  color: white;
+}

@@ -1,0 +1,139 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 280px;
+  background: linear-gradient(180deg, #f7f9fc 0%, #fffaf2 100%);
+}
+
+.header {
+  padding: 1rem 1rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.avatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--butter), var(--butter-deep));
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.headerText h2 {
+  font-size: 1rem;
+}
+
+.headerText p {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  scroll-behavior: smooth;
+}
+
+.bubble {
+  max-width: 92%;
+  padding: 0.7rem 0.85rem;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.agent {
+  align-self: flex-start;
+  background: white;
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+  color: var(--ink);
+}
+
+.user {
+  align-self: flex-end;
+  background: var(--blueberry);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.55rem;
+}
+
+.chip {
+  border: 1.5px solid rgba(59, 79, 138, 0.35);
+  background: var(--plate);
+  color: var(--blueberry-deep);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.chip:hover {
+  background: white;
+  transform: translateY(-1px);
+}
+
+.typing {
+  align-self: flex-start;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  padding: 0.25rem 0.5rem;
+}
+
+.composer {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem 1rem;
+  border-top: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.input {
+  flex: 1;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  background: white;
+  color: var(--ink);
+}
+
+.input:focus-visible {
+  box-shadow: var(--focus);
+  border-color: var(--blueberry);
+}
+
+.send {
+  border: none;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  background: var(--blueberry);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.send:hover {
+  background: var(--blueberry-deep);
+}
+
+.send:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
