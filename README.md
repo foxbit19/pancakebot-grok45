@@ -1,32 +1,44 @@
-# React + TypeScript + Vite
+# PancakeBot generated with Grok 4.5
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI agent that helps you design and build a custom pancake — pick a base, add toppings, and get suggestions along the way.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Interactive pancake builder (base + toppings)
+- Live preview of your pancake as you customize it
+- AI agent chat panel with suggestions and quick-add actions
+- Responsive, accessible UI
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+# Install dependencies
+npm install
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+# Run the dev server
+npm start
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The app will be available at `http://localhost:3000`.
+
+## Project Structure
+
+```
+src/
+  components/
+    PancakeBuilder/   # Base & topping selection, live preview
+    AgentChat/         # AI agent chat panel
+  data/
+    bases.js           # Pancake base options
+    toppings.js         # Topping options
+```
+
+## Scripts
+
+- `npm start` — run in development mode
+- `npm run build` — create a production build
+- `npm test` — run tests
+
+## License
+
+MIT
